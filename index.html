@@ -356,7 +356,7 @@ function result(){bgm(null);$('shr').hidden=true;show('res');mine=0;$('rk').text
 $('reg').onsubmit=e=>{e.preventDefault();const n=$('nick').value.trim();if(!n){$('nick').focus();return}mine=Date.now();save('ch_rank',[...load('ch_rank',[]),{n,s:G.score,id:mine}].sort((a,b)=>b.s-a.s).slice(0,7));$('nick').value='';$('reg').hidden=true;ranks()};
 $('again').onclick=start;
 /* 공유: 자동 복사가 막힌 환경(미리보기, 인앱 브라우저)에서도 내용 상자는 항상 보인다 */
-const SHARE_URL='https://yej00001.github.io/cable-hell/'; // 게임을 올린 주소. 옮기면 여기만 수정
+const SHARE_URL='https://cable-hell.github.io/'; // 게임을 올린 주소. 옮기면 여기만 수정
 const share=async(id,t,done)=>{const x=$('sht'),b=$(id),name=b.dataset.name??=b.textContent;
  x.value=t;$('shr').hidden=false;$('shm').textContent='복사하는 중';x.focus({preventScroll:true});x.setSelectionRange(0,t.length);let ok=false;
  try{ok=document.execCommand('copy')}catch{}
